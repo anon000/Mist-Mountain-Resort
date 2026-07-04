@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Room Availability — Admin — Mist Mountain Resort</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+
+<header class="admin-header">
+  <div class="wrap admin-header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="26" height="26">
+          <path d="M4 34 L16 16 L24 26 L30 14 L44 34 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M2 34 H46" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">Mist Mountain<em>Admin</em></span>
+    </a>
+    <a href="index.html" class="text-link admin-back">← Back to site</a>
+  </div>
+</header>
+
+<main class="wrap admin-main">
+  <p class="eyebrow">Front Desk Tool</p>
+  <h1>Room availability</h1>
+  <p class="admin-lede">Adjust how many rooms of each type are open for booking. Changes save automatically and appear on the website right away.</p>
+
+  <div class="admin-grid" id="adminGrid">
+    <!-- Cards injected by admin.js -->
+  </div>
+
+  <div class="admin-footer-note">
+    <p><strong>Note:</strong> counts are saved in this browser only. If you manage the site from more than one computer, update the count on each device, or ask about setting up shared/cloud storage.</p>
+  </div>
+
+  <button class="btn btn--outline admin-reset" id="resetBtn">Reset all to defaults</button>
+  <p class="admin-saved" id="savedNote" aria-live="polite"></p>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>
